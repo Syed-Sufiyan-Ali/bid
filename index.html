@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="You are cordially invited to the wedding of Muhammad Abid Butt & Alisbah Naqvi — 11th January 2027, Karachi." />
+  <title>Muhammad Abid &amp; Alisbah — Wedding Invitation</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       PRELOADER / CINEMATIC OPENING
+  ════════════════════════════════════════════════ -->
+  <div id="preloader" role="status" aria-label="Loading invitation">
+    <canvas id="floral-canvas" aria-hidden="true"></canvas>
+
+    <div class="preloader-content">
+      <div class="monogram-ring" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="ring-svg">
+          <circle cx="100" cy="100" r="90" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="4 8" />
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#C9A84C" />
+              <stop offset="50%" stop-color="#E8D5A3" />
+              <stop offset="100%" stop-color="#C9A84C" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <p class="preloader-with">with love, we invite you to</p>
+      <h1 class="preloader-names">
+        <span class="name-groom">Muhammad Abid</span>
+        <span class="preloader-ampersand">&amp;</span>
+        <span class="name-bride">Alisbah Naqvi</span>
+      </h1>
+      <p class="preloader-date-hint">11 · January · 2027</p>
+
+      <button id="open-btn" class="open-btn" aria-label="Open the wedding invitation">
+        <span class="open-btn-text">Open Invitation</span>
+        <span class="open-btn-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       MAIN INVITATION — hidden until opened
+  ════════════════════════════════════════════════ -->
+  <main id="invitation" class="invitation" aria-hidden="true">
+
+    <!-- NAV -->
+    <nav class="nav" aria-label="Invitation navigation">
+      <ul>
+        <li><a href="#couple">Couple</a></li>
+        <li><a href="#details">Details</a></li>
+        <li><a href="#countdown">Countdown</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="couple" class="section hero-section" aria-label="Couple">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <p class="section-label">A Celebration of Love</p>
+
+        <div class="couple-names-wrap">
+          <span class="couple-name reveal-word">Muhammad Abid Butt</span>
+          <div class="couple-divider" aria-hidden="true">
+            <!-- SVG botanical sprig -->
+            <svg class="sprig" viewBox="0 0 320 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 30 Q80 10 160 30 Q240 50 310 30" stroke="#C9A84C" stroke-width="1" fill="none" />
+              <!-- left leaves -->
+              <ellipse cx="60" cy="22" rx="12" ry="5" transform="rotate(-20 60 22)" fill="#B5C4A0" opacity=".8" />
+              <ellipse cx="90" cy="17" rx="10" ry="4" transform="rotate(-10 90 17)" fill="#B5C4A0" opacity=".6" />
+              <!-- center bloom -->
+              <circle cx="160" cy="30" r="6" fill="#E8C4B8" />
+              <circle cx="160" cy="30" r="3" fill="#C9A84C" />
+              <!-- right leaves -->
+              <ellipse cx="230" cy="37" rx="12" ry="5" transform="rotate(20 230 37)" fill="#B5C4A0" opacity=".8" />
+              <ellipse cx="260" cy="43" rx="10" ry="4" transform="rotate(10 260 43)" fill="#B5C4A0" opacity=".6" />
+              <!-- tiny petals left -->
+              <circle cx="40" cy="27" r="3" fill="#E8C4B8" opacity=".7" />
+              <circle cx="120" cy="21" r="2.5" fill="#D4A0A0" opacity=".7" />
+              <!-- tiny petals right -->
+              <circle cx="200" cy="39" r="3" fill="#E8C4B8" opacity=".7" />
+              <circle cx="280" cy="35" r="2.5" fill="#D4A0A0" opacity=".7" />
+            </svg>
+          </div>
+          <span class="couple-name reveal-word">Alisbah Naqvi</span>
+        </div>
+
+        <p class="hero-tagline reveal-fade">Together with their families, joyfully invite you to share in the celebration of their marriage.</p>
+      </div>
+    </section>
+
+    <!-- ── EVENT DETAILS ── -->
+    <section id="details" class="section details-section" aria-label="Event details">
+      <div class="section-inner">
+        <p class="section-label">The Wedding</p>
+        <h2 class="section-heading">Join Us</h2>
+
+        <div class="details-grid">
+          <div class="detail-card reveal-up">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 4C15.163 4 8 11.163 8 20c0 12 16 28 16 28S40 32 40 20c0-8.837-7.163-16-16-16z" stroke="#C9A84C" stroke-width="1.5" />
+                <!-- decorative petal inside -->
+                <circle cx="24" cy="20" r="5" stroke="#C9A84C" stroke-width="1.2" fill="none" />
+                <circle cx="24" cy="20" r="2" fill="#C9A84C" />
+              </svg>
+            </div>
+            <h3 class="detail-label">Venue</h3>
+            <p class="detail-primary">Event Gardens</p>
+            <p class="detail-secondary">Gulistan-e-Johar, Block 16-A</p>
+            <p class="detail-secondary">Karachi, Pakistan</p>
+          </div>
+
+          <div class="detail-card detail-card--center reveal-up" style="--delay:.15s">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="17" stroke="#C9A84C" stroke-width="1.5" />
+                <path d="M24 10v14l8 5" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" />
+                <circle cx="24" cy="24" r="2" fill="#C9A84C" />
+              </svg>
+            </div>
+            <h3 class="detail-label">Date &amp; Time</h3>
+            <p class="detail-primary">11 January 2027</p>
+            <p class="detail-secondary">Monday</p>
+            <p class="detail-secondary">04:00 PM (PKT)</p>
+          </div>
+
+          <div class="detail-card reveal-up" style="--delay:.3s">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- stylised ring -->
+                <circle cx="24" cy="24" r="13" stroke="#C9A84C" stroke-width="1.5" />
+                <circle cx="24" cy="24" r="7" stroke="#C9A84C" stroke-width="1" fill="none" />
+                <!-- diamond on top -->
+                <polygon points="24,8 20,13 24,16 28,13" fill="#E8D5A3" stroke="#C9A84C" stroke-width=".8" />
+              </svg>
+            </div>
+            <h3 class="detail-label">Dress Code</h3>
+            <p class="detail-primary">Formal Elegance</p>
+            <p class="detail-secondary">Traditional or Western attire</p>
+            <p class="detail-secondary">is warmly welcome</p>
+          </div>
+        </div>
+
+        <a
+          class="map-btn reveal-fade"
+          href="https://www.google.com/maps/dir/?api=1&destination=Event+Gardens+Gulistan-e-Johar+Block+16-A+Karachi+Pakistan"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Get directions to Event Gardens on Google Maps"
+        >
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="16" height="16">
+            <path d="M10 2a5 5 0 000 10A5 5 0 0010 2zM2 17c0-3 3.5-5 8-5s8 2 8 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          Get Directions
+        </a>
+      </div>
+    </section>
+
+    <!-- ── COUNTDOWN ── -->
+    <section id="countdown" class="section countdown-section" aria-label="Countdown to the wedding">
+      <canvas id="countdown-canvas" class="countdown-canvas" aria-hidden="true"></canvas>
+      <div class="section-inner countdown-inner">
+        <p class="section-label">Days Until Forever</p>
+        <h2 class="section-heading countdown-heading">We Are Getting Married In</h2>
+
+        <div class="countdown-grid" id="countdown-grid" aria-live="polite" aria-atomic="true">
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-days">--</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-hours">--</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-mins">--</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-secs">--</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── RSVP ── -->
+    <section id="rsvp" class="section rsvp-section" aria-label="RSVP">
+      <div class="section-inner rsvp-inner">
+        <p class="section-label">Your Presence</p>
+        <h2 class="section-heading">Will You Join Us?</h2>
+        <p class="rsvp-subtext">Kindly let us know so we may arrange a seat for you.</p>
+
+        <form id="rsvp-form" class="rsvp-form" novalidate aria-label="RSVP form">
+          <div class="form-group">
+            <label for="guest-name">Full Name</label>
+            <input type="text" id="guest-name" name="guestName" placeholder="Your name" autocomplete="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="guest-count">Number of Guests</label>
+            <select id="guest-count" name="guestCount" required>
+              <option value="" disabled selected>Select guests</option>
+              <option value="1">Just me (1)</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+            </select>
+          </div>
+
+          <div class="rsvp-choices" role="group" aria-labelledby="rsvp-choice-label">
+            <p id="rsvp-choice-label" class="form-inline-label">Your response</p>
+            <div class="choice-row">
+              <label class="choice-label">
+                <input type="radio" name="attending" value="yes" required />
+                <span class="choice-pill choice-pill--yes">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7l3.5 3.5L12 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Joyfully Accept
+                </span>
+              </label>
+              <label class="choice-label">
+                <input type="radio" name="attending" value="no" required />
+                <span class="choice-pill choice-pill--no">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 3l8 8M11 3L3 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  Regretfully Decline
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">Send RSVP</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ── CLOSING ── -->
+    <section class="section closing-section" aria-label="Closing message">
+      <canvas id="closing-canvas" class="closing-canvas" aria-hidden="true"></canvas>
+      <div class="closing-inner">
+        <div class="closing-ornament" aria-hidden="true">
+          <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- large blossom centre -->
+            <g transform="translate(200,90)">
+              <ellipse rx="22" ry="38" transform="rotate(0)" fill="#E8C4B8" opacity=".9" />
+              <ellipse rx="22" ry="38" transform="rotate(45)" fill="#D4A0A0" opacity=".8" />
+              <ellipse rx="22" ry="38" transform="rotate(90)" fill="#E8C4B8" opacity=".9" />
+              <ellipse rx="22" ry="38" transform="rotate(135)" fill="#D4A0A0" opacity=".8" />
+              <ellipse rx="22" ry="38" transform="rotate(22.5)" fill="#F0D0C8" opacity=".7" />
+              <ellipse rx="22" ry="38" transform="rotate(67.5)" fill="#F0D0C8" opacity=".7" />
+              <ellipse rx="22" ry="38" transform="rotate(112.5)" fill="#F0D0C8" opacity=".7" />
+              <ellipse rx="22" ry="38" transform="rotate(157.5)" fill="#F0D0C8" opacity=".7" />
+              <circle r="10" fill="#C9A84C" />
+              <circle r="5" fill="#E8D5A3" />
+            </g>
+            <!-- small buds -->
+            <g transform="translate(100,60)">
+              <ellipse rx="10" ry="18" transform="rotate(0)" fill="#E8C4B8" opacity=".7" />
+              <ellipse rx="10" ry="18" transform="rotate(60)" fill="#D4A0A0" opacity=".7" />
+              <ellipse rx="10" ry="18" transform="rotate(120)" fill="#E8C4B8" opacity=".7" />
+              <circle r="4" fill="#C9A84C" />
+            </g>
+            <g transform="translate(300,120)">
+              <ellipse rx="10" ry="18" transform="rotate(0)" fill="#E8C4B8" opacity=".7" />
+              <ellipse rx="10" ry="18" transform="rotate(60)" fill="#D4A0A0" opacity=".7" />
+              <ellipse rx="10" ry="18" transform="rotate(120)" fill="#E8C4B8" opacity=".7" />
+              <circle r="4" fill="#C9A84C" />
+            </g>
+            <!-- stems -->
+            <path d="M200 90 Q180 130 100 160" stroke="#B5C4A0" stroke-width="1.5" fill="none" />
+            <path d="M200 90 Q220 130 300 160" stroke="#B5C4A0" stroke-width="1.5" fill="none" />
+            <!-- leaves -->
+            <ellipse cx="150" cy="140" rx="16" ry="7" transform="rotate(-30 150 140)" fill="#B5C4A0" opacity=".8" />
+            <ellipse cx="260" cy="145" rx="16" ry="7" transform="rotate(30 260 145)" fill="#B5C4A0" opacity=".8" />
+            <!-- small accent blooms on vines -->
+            <circle cx="130" cy="155" r="6" fill="#E8C4B8" opacity=".8" />
+            <circle cx="130" cy="155" r="2.5" fill="#C9A84C" />
+            <circle cx="275" cy="158" r="6" fill="#D4A0A0" opacity=".8" />
+            <circle cx="275" cy="158" r="2.5" fill="#C9A84C" />
+          </svg>
+        </div>
+
+        <p class="closing-quote">"And among His signs is this — that He created for you mates from among yourselves, that you may dwell in tranquillity with them."</p>
+        <p class="closing-ref">— Quran 30:21</p>
+
+        <div class="closing-names-wrap">
+          <span class="closing-name">Muhammad Abid Butt</span>
+          <span class="closing-amp">&amp;</span>
+          <span class="closing-name">Alisbah Naqvi</span>
+        </div>
+
+        <p class="closing-date">11 · January · 2027</p>
+        <p class="closing-footer">With love &amp; blessings from our families</p>
+      </div>
+    </section>
+
+  </main><!-- /invitation -->
+
+  <!-- ═══════════════════════════════════════════════
+       RSVP CONFIRMATION MODAL
+  ════════════════════════════════════════════════ -->
+  <div id="rsvp-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-bloom" aria-hidden="true">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(60,60)">
+            <ellipse rx="18" ry="30" transform="rotate(0)" fill="#E8C4B8" opacity=".9" />
+            <ellipse rx="18" ry="30" transform="rotate(60)" fill="#D4A0A0" opacity=".8" />
+            <ellipse rx="18" ry="30" transform="rotate(120)" fill="#E8C4B8" opacity=".9" />
+            <ellipse rx="18" ry="30" transform="rotate(30)" fill="#F0D0C8" opacity=".7" />
+            <ellipse rx="18" ry="30" transform="rotate(90)" fill="#F0D0C8" opacity=".7" />
+            <ellipse rx="18" ry="30" transform="rotate(150)" fill="#F0D0C8" opacity=".7" />
+            <circle r="8" fill="#C9A84C" />
+            <circle r="4" fill="#E8D5A3" />
+          </g>
+        </svg>
+      </div>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p class="modal-body" id="modal-body"></p>
+      <button class="modal-close-btn" id="modal-close" aria-label="Close">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- Floating petals container (appended by JS) -->
+  <div id="petal-field" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
